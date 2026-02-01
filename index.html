@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EchoLab - Text to Speech</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f4f4;
+            padding:30px;
+        }
+        h1{
+            text-align:center;
+        }
+        textarea, select, input, button{
+            width:100%;
+            margin-top:10px;
+            padding:10px;
+            font-size:16px;
+        }
+        button{
+            background:#007bff;
+            color:white;
+            border:none;
+            cursor:pointer;
+        }
+        button:hover{
+            background:#0056b3;
+        }
+        .box{
+            max-width:600px;
+            margin:auto;
+            background:white;
+            padding:20px;
+            border-radius:8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h1>🎤 EchoLab</h1>
+
+    <textarea id="textInput" rows="5" placeholder="Yahan text likho..."></textarea>
+
+    <label>Voice Select:</label>
+    <select id="voiceSelect"></select>
+
+    <label>Speed:</label>
+    <input type="range" id="rate" min="0.5" max="2" value="1" step="0.1">
+
+    <label>Pitch:</label>
+    <input type="range" id="pitch" min="0" max="2" value="1" step="0.1">
+
+    <button id="speakBtn">Speak</button>
+</div>
+
+<script src="tts.js"></script>
+</body>
+</html>
